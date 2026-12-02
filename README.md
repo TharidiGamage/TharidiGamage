@@ -96,7 +96,6 @@ Exploring spatially grounded multimodal Retrieval-Augmented Generation, combinin
 
 **Data & Tools:** PostgreSQL · MongoDB · Git · GitHub · Jupyter Notebook
 
-## 📈 GitHub Activity
 
 ## 📈 GitHub Activity
 
