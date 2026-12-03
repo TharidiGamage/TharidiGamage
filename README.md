@@ -100,10 +100,9 @@ Exploring spatially grounded multimodal Retrieval-Augmented Generation, combinin
 
 ## 📈 GitHub Activity
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=TharidiGamage&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Statistics](github-stats.svg)
 
-![Most-used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TharidiGamage&layout=compact&hide_border=true&theme=transparent)
-
+![Most-used Languages](top-languages.svg)
 
 </div>
 
